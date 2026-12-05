@@ -1,481 +1,127 @@
-<div align="center">
+<table width="100%">
+  <tr>
+    <td width="66%" valign="middle">
+      <p><sub>● OPEN TO NEW OPPORTUNITIES &nbsp;·&nbsp; SURAT, INDIA</sub></p>
+      <h1>Rajkumar Viroliya</h1>
+      <h3>Systems &amp; Infrastructure Engineer</h3>
+      <p><b>Executing automation. Eliminating downtime.</b></p>
+      <p>I have 7+ years of hands-on experience in server management, enterprise networking and bare-metal system building. Today I connect traditional IT with infrastructure as code: Proxmox, Docker and self-hosted automation.</p>
+      <p>
+        <a href="https://the.virkumar.in"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge" alt="Portfolio" /></a>
+        <a href="https://the.virkumar.in/resume"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-047857?style=for-the-badge" alt="Résumé" /></a>
+        <a href="https://linkedin.com/in/the-virkumar/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+      </p>
+    </td>
+    <td width="34%" valign="middle" align="center">
+      <img src="https://github.com/The-ViRkumar.png?size=460" width="260" alt="Portrait of Rajkumar Viroliya" />
+    </td>
+  </tr>
+</table>
 
-<!-- Header Banner with Tokyo Night Colors -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0D1117,10B981,3B82F6&height=200&section=header&text=The-ViRkumar&fontSize=80&fontAlignY=35&animation=twinkling&fontColor=fff" width="100%" />
+<table width="100%">
+  <tr>
+    <td width="25%" align="center"><h2>7+</h2><sub>years in IT infrastructure</sub></td>
+    <td width="25%" align="center"><h2>4</h2><sub>tools built, 2 of them open source</sub></td>
+    <td width="25%" align="center"><h2>75+</h2><sub>ready-made stacks in ViRkumar-OPS</sub></td>
+    <td width="25%" align="center"><h2>3</h2><sub>work awards, 2022 to 2024</sub></td>
+  </tr>
+</table>
 
-</div>
-
-<!-- Animated Typing Text -->
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=100&lines=DevOps+Enthusiast+%F0%9F%9A%80;Learning+%26+Building+Every+Day;Docker+%7C+Automation+%7C+Cloud" alt="Typing SVG" />
-  </a>
+  <img src="./banner.svg" width="100%" alt="An example file request through my stack: Tailscale, Caddy, Docker, Nextcloud, TrueNAS." />
 </p>
 
-<!-- Profile Badges with Animated Visitor Counter -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=The-ViRkumar&label=Profile+Views&color=10B981&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/The-ViRkumar?label=Followers&style=for-the-badge&color=3B82F6&logo=github" alt="Followers" />
-  <img src="https://img.shields.io/badge/Learning-DevOps%20%26%20Cloud-10B981?style=for-the-badge" alt="Focus" />
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Learn-success?style=for-the-badge" alt="Status" />
-</p>
+## What I do
 
-<!-- Alternative Animated Visitor Counters (uncomment to use different styles) -->
-<!-- Neon Style: <img src="https://visitcount.itsvg.in/api?id=The-ViRkumar&label=Profile%20Views&color=6&icon=5&pretty=true" /> -->
-<!-- Matrix Style: <img src="https://visitcount.itsvg.in/api?id=The-ViRkumar&label=Visitors&color=2&icon=2&pretty=false" /> -->
+<table width="100%">
+  <tr>
+    <td width="33%" valign="top"><h3>Servers &amp; storage</h3>Proxmox virtualisation, TrueNAS, Synology and QNAP storage, custom server builds on Linux and Windows Server.</td>
+    <td width="33%" valign="top"><h3>Networks &amp; security</h3>pfSense and OPNsense firewalls, Tailscale site-to-site networks, routing and reverse proxying with Caddy.</td>
+    <td width="34%" valign="top"><h3>Automation &amp; tools</h3>Docker Compose services, n8n workflows, Tactical RMM, Bash scripts and my own desktop and web tools.</td>
+  </tr>
+</table>
 
----
+## Selected work
 
-<!-- About Me Section -->
-<div align="center">
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://ops.virkumar.in/"><img src="https://the.virkumar.in/assets/projects/ops.jpg" width="100%" alt="ViRkumar-OPS dashboard" /></a>
+      <h3><a href="https://ops.virkumar.in/">ViRkumar-OPS</a></h3>
+      <p>My Docker stack manager. Pick stacks from a library and each one is installed in its own folder with your domain and fresh secrets.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://util.virkumar.in/"><img src="https://the.virkumar.in/assets/projects/virutil.jpg" width="100%" alt="VirUtil Windows admin toolkit page" /></a>
+      <h3><a href="https://util.virkumar.in/">VirUtil</a></h3>
+      <p>A Windows admin toolkit in one command: diagnostics, security health, repair, users, network and software deployment in one PowerShell console.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <img src="https://the.virkumar.in/assets/projects/autodoc.png" width="72" alt="" />
+      <h3><a href="https://github.com/The-ViRkumar/AutoDoc">AutoDoc</a></h3>
+      <p>Records a workflow and turns it into a step-by-step guide with a screenshot per click, automatic captions and one-click export. Windows, macOS and Linux.</p>
+      <p><sub>Python · open source</sub> &nbsp; <a href="https://github.com/The-ViRkumar/AutoDoc/releases/latest"><b>Download →</b></a></p>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <img src="https://the.virkumar.in/assets/projects/mediastager.png" width="72" alt="" />
+      <h3><a href="https://github.com/The-ViRkumar/MediaStager">MediaStager</a></h3>
+      <p>Batch-renames messy TV episode and movie files, and their folders, into names that Jellyfin and Plex recognise.</p>
+      <p><sub>Python · open source · MIT</sub> &nbsp; <a href="https://github.com/The-ViRkumar/MediaStager/releases/latest"><b>Download →</b></a></p>
+    </td>
+  </tr>
+</table>
 
-## 👨‍💻 About Me
+## Infrastructure and private work
 
-</div>
+- **Zero-trust site-to-site network** joining locations without static IPs, using Tailscale subnets and exit nodes
+- **Self-hosted automation and remote management** with n8n and Tactical RMM on Docker
+- **Homelab services** on Proxmox and Docker Compose: mail, files and TrueNAS storage
+- **Service-centre CRM** for repair jobs, warranty claims and public repair tracking (React, TypeScript, Directus, PostgreSQL)
+- **Self-hosted AI agent:** deploying and managing Nous Research's open-source Hermes Agent
+- **One database per client hosting** with Directus and PostgreSQL *(automation in progress)*
 
-```yaml
-role: "DevOps Learner & Tech Enthusiast"
-location: "Learning & Growing 🌱"
-current_focus: ["Docker Containers", "Web Deployment", "Domain Management", "Automation"]
-learning: "Building practical DevOps skills one project at a time"
-interests: ["Self-hosting", "Container Management", "Cloud Infrastructure", "Workflow Automation"]
-goal: "Master DevOps practices and build reliable systems"
+## Toolbox
+
+| Area | Tools |
+|---|---|
+| Virtualisation & storage | ![Proxmox VE](https://img.shields.io/badge/Proxmox_VE-111827?style=flat-square&logo=proxmox&logoColor=E57000) ![TrueNAS](https://img.shields.io/badge/TrueNAS-111827?style=flat-square&logo=truenas&logoColor=0095D5) ![Synology](https://img.shields.io/badge/Synology-111827?style=flat-square) ![QNAP](https://img.shields.io/badge/QNAP-111827?style=flat-square) |
+| Networking & security | ![pfSense](https://img.shields.io/badge/pfSense-111827?style=flat-square&logo=pfsense&logoColor=white) ![OPNsense](https://img.shields.io/badge/OPNsense-111827?style=flat-square&logo=opnsense&logoColor=D94F00) ![Tailscale](https://img.shields.io/badge/Tailscale-111827?style=flat-square&logo=tailscale&logoColor=white) ![Caddy](https://img.shields.io/badge/Caddy-111827?style=flat-square&logo=caddy&logoColor=1F88C0) |
+| Containers & systems | ![Docker](https://img.shields.io/badge/Docker-111827?style=flat-square&logo=docker&logoColor=2496ED) ![Linux](https://img.shields.io/badge/Linux-111827?style=flat-square&logo=linux&logoColor=FCC624) ![Windows Server](https://img.shields.io/badge/Windows_Server-111827?style=flat-square) ![macOS](https://img.shields.io/badge/macOS-111827?style=flat-square&logo=apple&logoColor=white) |
+| Automation | ![n8n](https://img.shields.io/badge/n8n-111827?style=flat-square&logo=n8n&logoColor=EA4B71) ![Tactical RMM](https://img.shields.io/badge/Tactical_RMM-111827?style=flat-square) ![Bash](https://img.shields.io/badge/Bash-111827?style=flat-square&logo=gnubash&logoColor=4EAA25) ![PowerShell](https://img.shields.io/badge/PowerShell-111827?style=flat-square) |
+| Software & hosting | ![Python](https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=FFD43B) ![TypeScript](https://img.shields.io/badge/TypeScript-111827?style=flat-square&logo=typescript&logoColor=3178C6) ![React](https://img.shields.io/badge/React-111827?style=flat-square&logo=react&logoColor=61DAFB) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111827?style=flat-square&logo=postgresql&logoColor=4169E1) ![Directus](https://img.shields.io/badge/Directus-111827?style=flat-square&logo=directus&logoColor=white) ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-111827?style=flat-square&logo=cloudflareworkers&logoColor=F38020) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-111827?style=flat-square&logo=githubactions&logoColor=2088FF) |
+
+## Career
+
+<table width="100%">
+  <tr>
+    <td width="40%" valign="top"><h3>Experience</h3><b>IT Infrastructure Engineer</b><br /><sub>2018 – Present · Surat, India</sub></td>
+    <td width="32%" valign="top"><h3>Awards</h3>Superstar of the Year · 2024<br />Rising Star of the Year · 2023<br />Best Team Leader of the Year · 2022</td>
+    <td width="28%" valign="top"><h3>Education</h3>Diploma in ISMAC – Cyber Security<br /><sub>2018 – 2019</sub><br /><br /><sub>English · Hindi · Gujarati</sub></td>
+  </tr>
+</table>
+
+## Read my CV from your terminal
+
+```powershell
+irm https://the.virkumar.in/cv.txt
 ```
 
-<div align="center">
-
-*I'm on a journey to learn DevOps! Currently working with Docker containers, deploying applications, managing domains, and exploring automation. Every day is a new learning opportunity.* 🚀
-
-</div>
+It prints plain text and runs nothing.
 
 ---
 
-<!-- Tech Stack Section -->
 <div align="center">
 
-## 🛠️ Technologies I Work With
+<h2>Let's talk</h2>
 
-</div>
+<p>Need someone to build, secure or automate your infrastructure?</p>
 
-<table align="center">
-<tr>
-<td align="center" width="50%">
-
-### 🐳 **Containerization**
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=docker" width="64" height="64" alt="Docker" />
-  <br><br>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Portainer-13BEF9?style=for-the-badge&logo=portainer&logoColor=white" />
+<p>
+  <a href="mailto:rajviroliya200@gmail.com"><img src="https://img.shields.io/badge/Email_me-2563EB?style=for-the-badge" alt="Email me" /></a>
+  <a href="https://linkedin.com/in/the-virkumar/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://x.com/The_ViRkumar"><img src="https://img.shields.io/badge/X-111827?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://the.virkumar.in"><img src="https://img.shields.io/badge/the.virkumar.in-047857?style=for-the-badge" alt="Portfolio website" /></a>
 </p>
-
-<sub>Deploying and managing containers</sub>
-
-</td>
-<td align="center" width="50%">
-
-### ⚙️ **Automation**
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=bash" width="64" height="64" alt="Automation" />
-  <br><br>
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
-</p>
-
-<sub>Workflow automation & scripting</sub>
-
-</td>
-</tr>
-
-<tr>
-<td align="center" width="50%">
-
-### ☁️ **Cloud Platform**
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=oracle" width="64" height="64" alt="Oracle Cloud" />
-  <br><br>
-  <img src="https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
-</p>
-
-<sub>Exploring cloud infrastructure</sub>
-
-</td>
-<td align="center" width="50%">
-
-### 📊 **Monitoring**
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=grafana" width="64" height="64" alt="Monitoring" />
-  <br><br>
-  <img src="https://img.shields.io/badge/Uptime_Kuma-5CDD8B?style=for-the-badge&logo=ubiquiti&logoColor=white" />
-</p>
-
-<sub>Keeping services healthy</sub>
-
-</td>
-</tr>
-
-<tr>
-<td align="center" width="50%">
-
-### 🌐 **Web Servers & Proxies**
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nginx" width="64" height="64" alt="Web Servers" />
-  <br><br>
-  <img src="https://img.shields.io/badge/Caddy-1F88C0?style=for-the-badge&logo=caddy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Traefik-24A1C1?style=for-the-badge&logo=traefikproxy&logoColor=white" />
-</p>
-
-<sub>Reverse proxies & SSL management</sub>
-
-</td>
-<td align="center" width="50%">
-
-### 🗄️ **Databases**
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis" width="64" height="64" alt="Databases" />
-  <br><br>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <br>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
-  <br>
-  <img src="https://img.shields.io/badge/MS_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
-</p>
-
-<sub>Working with different databases</sub>
-
-</td>
-</tr>
-
-<tr>
-<td align="center" width="50%">
-
-### 🖥️ **Operating Systems**
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,apple,windows" width="64" height="64" alt="Operating Systems" />
-  <br><br>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
-  <br>
-  <img src="https://img.shields.io/badge/Rocky_Linux-10B981?style=for-the-badge&logo=rockylinux&logoColor=white" />
-  <br>
-  <img src="https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white" />
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
-</p>
-
-<sub>Comfortable with multiple OS</sub>
-
-</td>
-<td align="center" width="50%">
-
-### 🔐 **Security & Backup**
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=linux" width="64" height="64" alt="Security" />
-  <br><br>
-  <img src="https://img.shields.io/badge/Authentik-FD4B2D?style=for-the-badge&logo=auth0&logoColor=white" />
-  <br>
-  <img src="https://img.shields.io/badge/BorgBackup-10B981?style=for-the-badge&logo=linux&logoColor=white" />
-</p>
-
-<sub>Learning security best practices</sub>
-
-</td>
-</tr>
-
-<tr>
-<td align="center" colspan="2">
-
-### 📝 **Configuration**
-
-<p align="center">
-  <img src="https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white" />
-  <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" />
-</p>
-
-<sub>Docker Compose & configuration files</sub>
-
-</td>
-</tr>
-</table>
-
----
-
-<!-- Random Dev Quote -->
-<div align="center">
-
-### 💭 Quote of the Day
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
-
-</div>
-
----
-
-<!-- Random Programming Joke -->
-<div align="center">
-
-### 😄 Dev Humor
-
-<img src="https://readme-jokes.vercel.app/api?theme=tokyonight&hideBorder" alt="Jokes Card" />
-
-</div>
-
----
-
-<!-- Learning Path Section -->
-<div align="center">
-
-## 📚 My Learning Journey
-
-</div>
-
-<table align="center">
-  <tr>
-    <td align="center" width="33%">
-      <br>
-      <img src="https://img.icons8.com/color/96/000000/docker.png" width="64" /><br><br>
-      <b>✅ Currently Doing</b><br>
-      <sub>Docker deployments</sub><br>
-      <sub>Container management</sub><br>
-      <sub>Domain configuration</sub><br>
-      <sub>Basic automation</sub>
-      <br><br>
-    </td>
-    <td align="center" width="33%">
-      <br>
-      <img src="https://img.icons8.com/color/96/000000/book.png" width="64" /><br><br>
-      <b>📖 Learning Now</b><br>
-      <sub>Docker networking</sub><br>
-      <sub>Reverse proxies</sub><br>
-      <sub>Monitoring tools</sub><br>
-      <sub>Backup strategies</sub>
-      <br><br>
-    </td>
-    <td align="center" width="33%">
-      <br>
-      <img src="https://img.icons8.com/color/96/000000/rocket.png" width="64" /><br><br>
-      <b>🎯 Future Goals</b><br>
-      <sub>Kubernetes basics</sub><br>
-      <sub>CI/CD pipelines</sub><br>
-      <sub>Infrastructure as Code</sub><br>
-      <sub>Advanced automation</sub>
-      <br><br>
-    </td>
-  </tr>
-</table>
-
----
-
-<!-- GitHub Stats Section -->
-<div align="center">
-
-## 📊 GitHub Stats
-
-</div>
-
-<div align="center">
-
-<table>
-  <tr>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=The-ViRkumar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=10B981&text_color=C9D1D9&icon_color=3B82F6&count_private=true&include_all_commits=true" alt="GitHub Stats" />
-    </td>
-    <td>
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=The-ViRkumar&theme=tokyonight&hide_border=true&background=0D1117&ring=10B981&fire=3B82F6&currStreakLabel=10B981&sideLabels=10B981&dates=C9D1D9" alt="GitHub Streak" />
-    </td>
-  </tr>
-</table>
-
-<br>
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=The-ViRkumar&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=10B981&text_color=C9D1D9&langs_count=8" alt="Top Languages" />
-
-
-</div>
-
----
-
-<!-- Trophies Section -->
-<div align="center">
-
-## 🏆 GitHub Achievements
-
-<img src="https://github-profile-trophy.vercel.app/?username=The-ViRkumar&theme=tokyonight&no-bg=true&no-frame=true&margin-w=15&column=7&rank=SECRET,SSS,SS,S,AAA,AA,A,B" alt="GitHub Trophies" />
-
-</div>
-
----
-
-<!-- What I'm Working On -->
-<div align="center">
-
-## 🚀 What I'm Working On
-
-</div>
-
-<table align="center">
-  <tr>
-    <td align="center" width="50%">
-      <br>
-      <img src="https://skillicons.dev/icons?i=docker" width="64" height="64" alt="Docker" /><br><br>
-      <b>🐳 Docker Projects</b><br>
-      <sub>Self-hosting applications</sub><br>
-      <sub>Learning container best practices</sub><br>
-      <sub>Building docker-compose stacks</sub>
-      <br><br>
-    </td>
-    <td align="center" width="50%">
-      <br>
-      <img src="https://img.icons8.com/color/96/000000/domain.png" width="64" /><br><br>
-      <b>🌐 Domain & Hosting</b><br>
-      <sub>Managing domains</sub><br>
-      <sub>SSL certificates setup</sub><br>
-      <sub>DNS configuration</sub>
-      <br><br>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <br>
-      <img src="https://img.icons8.com/fluency/96/000000/workflow.png" width="64" /><br><br>
-      <b>⚙️ Automation</b><br>
-      <sub>n8n workflow automation</sub><br>
-      <sub>Basic bash scripting</sub><br>
-      <sub>Task scheduling</sub>
-      <br><br>
-    </td>
-    <td align="center" width="50%">
-      <br>
-      <img src="https://img.icons8.com/color/96/000000/monitor.png" width="64" /><br><br>
-      <b>📊 Monitoring</b><br>
-      <sub>Uptime monitoring</sub><br>
-      <sub>Service health checks</sub><br>
-      <sub>Alert notifications</sub>
-      <br><br>
-    </td>
-  </tr>
-</table>
-
----
-
-<!-- Projects Section with Enhanced Showcase Cards -->
-<div align="center">
-
-## 💡 Featured Projects
-
-<!-- Project Card 1 -->
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🐳 Docker Project</h3>
-      <div align="center">
-        <a href="https://github.com/The-ViRkumar/YOUR_REPO_NAME" target="_blank">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=The-ViRkumar&repo=YOUR_REPO_NAME&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=10B981&text_color=C9D1D9&icon_color=3B82F6" alt="Project 1" width="100%" />
-        </a>
-        <br><br>
-        <p>
-          <a href="https://github.com/The-ViRkumar/YOUR_REPO_NAME" target="_blank">
-            <img src="https://img.shields.io/badge/Code-View%20Repository-10B981?style=for-the-badge&logo=github" />
-          </a>
-          <a href="https://your-demo-link.com" target="_blank">
-            <img src="https://img.shields.io/badge/Demo-Live%20Preview-3B82F6?style=for-the-badge&logo=vercel" />
-          </a>
-        </p>
-        <p><strong>🛠️ Tech Stack:</strong></p>
-        <p>
-          <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-          <img src="https://img.shields.io/badge/Portainer-13BEF9?style=flat-square&logo=portainer&logoColor=white" />
-          <img src="https://img.shields.io/badge/Caddy-1F88C0?style=flat-square&logo=caddy&logoColor=white" />
-        </p>
-      </div>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">⚙️ Automation Project</h3>
-      <div align="center">
-        <a href="https://github.com/The-ViRkumar/YOUR_REPO_NAME_2" target="_blank">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=The-ViRkumar&repo=YOUR_REPO_NAME_2&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=10B981&text_color=C9D1D9&icon_color=3B82F6" alt="Project 2" width="100%" />
-        </a>
-        <br><br>
-        <p>
-          <a href="https://github.com/The-ViRkumar/YOUR_REPO_NAME_2" target="_blank">
-            <img src="https://img.shields.io/badge/Code-View%20Repository-10B981?style=for-the-badge&logo=github" />
-          </a>
-          <a href="https://your-demo-link-2.com" target="_blank">
-            <img src="https://img.shields.io/badge/Demo-Live%20Preview-3B82F6?style=for-the-badge&logo=vercel" />
-          </a>
-        </p>
-        <p><strong>🛠️ Tech Stack:</strong></p>
-        <p>
-          <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
-          <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-          <img src="https://img.shields.io/badge/YAML-CB171E?style=flat-square&logo=yaml&logoColor=white" />
-        </p>
-      </div>
-    </td>
-  </tr>
-</table>
-
-</div>
-
----
-
-<!-- Connect Section -->
-<div align="center">
-
-## 🌐 Connect With Me
-
-<p align="center">
-  <a href="https://linkedin.com/in/the-virkumar" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" width="48" height="48" alt="LinkedIn" />
-  </a>
-  <a href="https://twitter.com/The_ViRkumar" target="_blank">
-    <img src="https://skillicons.dev/icons?i=twitter" width="48" height="48" alt="X (Twitter)" />
-  </a>
-  <a href="https://instagram.com/the.virkumar" target="_blank">
-    <img src="https://skillicons.dev/icons?i=instagram" width="48" height="48" alt="Instagram" />
-  </a>
-  <a href="https://github.com/The-ViRkumar" target="_blank">
-    <img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://facebook.com/The.ViRkumar" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-  </a>
-  <a href="mailto:rajviroliya200@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
-
-</div>
-
----
-
-<!-- Quote Section -->
-<div align="center">
-
-### 💭 My DevOps Journey
-
-*"Every expert was once a beginner. Every master was once a student. Keep learning, keep building!"* 🚀
-
-</div>
-
----
-
-<!-- Footer with Tokyo Night Colors -->
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0D1117,10B981,3B82F6&height=120&section=footer" width="100%" />
-
-**⭐ From [The-ViRkumar](https://github.com/The-ViRkumar) | Learning DevOps, one container at a time 🐳**
 
 </div>
